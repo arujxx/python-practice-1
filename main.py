@@ -15,7 +15,7 @@ gpa=avg/25
 
 print("=" * 30)
 print("STUDENT REPORT CARD")
-print("==============================")
+print("=" * 30)
 print("Student:", sn)
 print("Math:", mg)
 print("Physics:", phg)
